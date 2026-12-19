@@ -1,0 +1,1014 @@
+{
+  "info": {
+    "_postman_id": "ddc266d4-b9ae-4444-b3c5-f8736705fb92",
+    "name": "web project",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60868636",
+    "_collection_link": "https://go.postman.co/collection/60868636-ddc266d4-b9ae-4444-b3c5-f8736705fb92?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "test project",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "test project",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                ""
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 10:48:37 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "53"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"VoltStock API is running\",\n    \"docs\": \"/docs\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "get docs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/docs",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "docs"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get docs",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/docs",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "docs"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 10:49:39 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "1012"
+            },
+            {
+              "key": "content-type",
+              "value": "text/html; charset=utf-8"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "    \n<!DOCTYPE html>\n<html>\n    <head>\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n        <link type=\"text/css\" rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui.css\">\n        <link rel=\"shortcut icon\" href=\"https://fastapi.tiangolo.com/img/favicon.png\">\n        <title>VoltStock API - Swagger UI</title>\n    </head>\n    <body>\n        <div id=\"swagger-ui\">\n    </div>\n        <script src=\"https://cdn.jsdelivr.net/npm/swagger-ui-dist@5/swagger-ui-bundle.js\"></script>\n        <!-- `SwaggerUIBundle` is now available on the page -->\n        <script>\n    const ui = SwaggerUIBundle({\n        url: '/openapi.json',\n    \"dom_id\": \"#swagger-ui\",\n\"layout\": \"BaseLayout\",\n\"deepLinking\": true,\n\"showExtensions\": true,\n\"showCommonExtensions\": true,\noauth2RedirectUrl: window.location.origin + '/docs/oauth2-redirect',\n    presets: [\n        SwaggerUIBundle.presets.apis,\n        SwaggerUIBundle.SwaggerUIStandalonePreset\n        ],\n    })\n    </script>\n    </body>\n</html>"
+        }
+      ]
+    },
+    {
+      "name": "get all data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/components",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "components"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get all data",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/components",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "components"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 10:50:27 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "2654"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"id\": 3,\n        \"name\": \"Arduino Nano V3.0\",\n        \"category\": \"Microcontroller\",\n        \"price\": 5.3,\n        \"quantity\": 12,\n        \"description\": \"Compact ATmega328P development board\"\n    },\n    {\n        \"id\": 4,\n        \"name\": \"Raspberry Pi Pico W\",\n        \"category\": \"Microcontroller\",\n        \"price\": 6,\n        \"quantity\": 3,\n        \"description\": \"RP2040 microcontroller with wireless networking (Low Stock)\"\n    },\n    {\n        \"id\": 5,\n        \"name\": \"STM32F103C8T6 Blue Pill\",\n        \"category\": \"Microcontroller\",\n        \"price\": 3.5,\n        \"quantity\": 22,\n        \"description\": \"ARM Cortex-M3 development board\"\n    },\n    {\n        \"id\": 6,\n        \"name\": \"DHT22 AM2302\",\n        \"category\": \"Sensor\",\n        \"price\": 4.99,\n        \"quantity\": 28,\n        \"description\": \"Digital temperature and humidity sensor\"\n    },\n    {\n        \"id\": 7,\n        \"name\": \"HC-SR04 Ultrasonic\",\n        \"category\": \"Sensor\",\n        \"price\": 2.5,\n        \"quantity\": 50,\n        \"description\": \"Ultrasonic distance measuring module 2cm-400cm\"\n    },\n    {\n        \"id\": 8,\n        \"name\": \"MPU6050\",\n        \"category\": \"Sensor\",\n        \"price\": 3.15,\n        \"quantity\": 2,\n        \"description\": \"3-axis gyroscope and accelerometer module (Low Stock)\"\n    },\n    {\n        \"id\": 9,\n        \"name\": \"LDR Photoresistor\",\n        \"category\": \"Sensor\",\n        \"price\": 0.15,\n        \"quantity\": 120,\n        \"description\": \"Light dependent resistor for light sensing\"\n    },\n    {\n        \"id\": 10,\n        \"name\": \"0.96\\\" I2C OLED Blue/Yellow\",\n        \"category\": \"Display\",\n        \"price\": 4.5,\n        \"quantity\": 18,\n        \"description\": \"128x64 pixel OLED display module\"\n    },\n    {\n        \"id\": 11,\n        \"name\": \"16x2 LCD with I2C Backpack\",\n        \"category\": \"Display\",\n        \"price\": 3.8,\n        \"quantity\": 4,\n        \"description\": \"16 character x 2 line LCD screen (Low Stock)\"\n    },\n    {\n        \"id\": 12,\n        \"name\": \"2.4\\\" TFT Touch Screen\",\n        \"category\": \"Display\",\n        \"price\": 8.99,\n        \"quantity\": 10,\n        \"description\": \"SPI interface 240x320 LCD with touch panel\"\n    },\n    {\n        \"id\": 13,\n        \"name\": \"10k Ohm Resistor Pack (100pcs)\",\n        \"category\": \"Passive\",\n        \"price\": 1.5,\n        \"quantity\": 85,\n        \"description\": \"1/4W 10k ohm carbon film resistors\"\n    },\n    {\n        \"id\": 14,\n        \"name\": \"100uF Electrolytic Capacitor\",\n        \"category\": \"Passive\",\n        \"price\": 0.1,\n        \"quantity\": 500,\n        \"description\": \"50V electrolytic capacitor\"\n    },\n    {\n        \"id\": 15,\n        \"name\": \"LM2596 Buck Converter\",\n        \"category\": \"Power\",\n        \"price\": 2.25,\n        \"quantity\": 35,\n        \"description\": \"Adjustable step-down DC-DC power supply module\"\n    },\n    {\n        \"id\": 16,\n        \"name\": \"18650 Battery Holder (2-slot)\",\n        \"category\": \"Power\",\n        \"price\": 0.8,\n        \"quantity\": 0,\n        \"description\": \"Dual 18650 lithium battery case (Out of Stock)\"\n    },\n    {\n        \"id\": 17,\n        \"name\": \"L298N Dual H-Bridge\",\n        \"category\": \"Module\",\n        \"price\": 3.99,\n        \"quantity\": 15,\n        \"description\": \"Motor driver module for DC and stepper motors\"\n    },\n    {\n        \"id\": 18,\n        \"name\": \"5V 1-Channel Relay Module\",\n        \"category\": \"Module\",\n        \"price\": 1.8,\n        \"quantity\": 30,\n        \"description\": \"Optocoupler isolation relay for high-load switching\"\n    },\n    {\n        \"id\": 19,\n        \"name\": \"Breadboard 830 Tie Points\",\n        \"category\": \"Accessory\",\n        \"price\": 4,\n        \"quantity\": 25,\n        \"description\": \"Solderless prototyping breadboard\"\n    },\n    {\n        \"id\": 20,\n        \"name\": \"Jumper Wires M-F (40pcs)\",\n        \"category\": \"Accessory\",\n        \"price\": 2.2,\n        \"quantity\": 60,\n        \"description\": \"20cm Dupont cable male to female\"\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "get low quantities",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/components/low-stock",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "components",
+            "low-stock"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get low quantities",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/components/low-stock",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "components",
+                "low-stock"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 10:53:13 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "620"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"id\": 16,\n        \"name\": \"18650 Battery Holder (2-slot)\",\n        \"category\": \"Power\",\n        \"price\": 0.8,\n        \"quantity\": 0,\n        \"description\": \"Dual 18650 lithium battery case (Out of Stock)\"\n    },\n    {\n        \"id\": 8,\n        \"name\": \"MPU6050\",\n        \"category\": \"Sensor\",\n        \"price\": 3.15,\n        \"quantity\": 2,\n        \"description\": \"3-axis gyroscope and accelerometer module (Low Stock)\"\n    },\n    {\n        \"id\": 4,\n        \"name\": \"Raspberry Pi Pico W\",\n        \"category\": \"Microcontroller\",\n        \"price\": 6,\n        \"quantity\": 3,\n        \"description\": \"RP2040 microcontroller with wireless networking (Low Stock)\"\n    },\n    {\n        \"id\": 11,\n        \"name\": \"16x2 LCD with I2C Backpack\",\n        \"category\": \"Display\",\n        \"price\": 3.8,\n        \"quantity\": 4,\n        \"description\": \"16 character x 2 line LCD screen (Low Stock)\"\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "delete id 4",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/components/4",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "components",
+            "4"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "delete id 4",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/components/4",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "components",
+                "4"
+              ]
+            }
+          },
+          "status": "No Content",
+          "code": 204,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 10:54:28 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": null
+        }
+      ]
+    },
+    {
+      "name": "get id 7",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/components/7",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "components",
+            "7"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get id 7",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/components/7",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "components",
+                "7"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 10:55:33 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "145"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": 7,\n    \"name\": \"HC-SR04 Ultrasonic\",\n    \"category\": \"Sensor\",\n    \"price\": 2.5,\n    \"quantity\": 50,\n    \"description\": \"Ultrasonic distance measuring module 2cm-400cm\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "get wrong id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/components/2",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "components",
+            "2"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get wrong id",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/components/2",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "components",
+                "2"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 10:56:04 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "42"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"detail\": \"Component with id 2 not found\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "get stats",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/stats",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "stats"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get stats",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/stats",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "stats"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 10:56:58 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "84"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"total_components\": 17,\n    \"total_units\": 1016,\n    \"stock_value\": 1217.82,\n    \"low_stock_count\": 3\n}"
+        }
+      ]
+    },
+    {
+      "name": "post",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"iphone-13\",\r\n  \"category\": \"phone\",\r\n  \"price\": 20000,\r\n  \"quantity\": 8\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/components",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "components"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "post",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"iphone-13\",\r\n  \"category\": \"phone\",\r\n  \"price\": 20000,\r\n  \"quantity\": 8\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/components",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "components"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 11:04:06 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "95"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": 21,\n    \"name\": \"iphone-13\",\n    \"category\": \"phone\",\n    \"price\": 20000,\n    \"quantity\": 8,\n    \"description\": null\n}"
+        }
+      ]
+    },
+    {
+      "name": "add stock",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"quantity\": 5\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/components/12/restock",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "components",
+            "12",
+            "restock"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "add stock",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"quantity\": 5\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/components/12/restock",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "components",
+                "12",
+                "restock"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 11:09:47 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "148"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": 12,\n    \"name\": \"2.4\\\" TFT Touch Screen\",\n    \"category\": \"Display\",\n    \"price\": 8.99,\n    \"quantity\": 15,\n    \"description\": \"SPI interface 240x320 LCD with touch panel\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "update row id: 9",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"quantity\": 35\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/components/9",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "components",
+            "9"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "update row id: 9",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"quantity\": 35\n}s",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/components/9",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "components",
+                "9"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 11:12:45 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "141"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": 9,\n    \"name\": \"LDR Photoresistor\",\n    \"category\": \"Sensor\",\n    \"price\": 0.15,\n    \"quantity\": 35,\n    \"description\": \"Light dependent resistor for light sensing\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "delete wrong id (id: 4)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"iphone-13\",\r\n  \"category\": \"phone\",\r\n  \"price\": 20000,\r\n  \"quantity\": 8\r\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/components/4",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "components",
+            "4"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "delete wrong id (id: 4)",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"iphone-13\",\r\n  \"category\": \"phone\",\r\n  \"price\": 20000,\r\n  \"quantity\": 8\r\n}"
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/components/4",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "components",
+                "4"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 11:13:54 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-length",
+              "value": "42"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"detail\": \"Component with id 4 not found\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "delete id: 15",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/components/15",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "components",
+            "15"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "delete id: 15",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/components/15",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "components",
+                "15"
+              ]
+            }
+          },
+          "status": "No Content",
+          "code": 204,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "date",
+              "value": "Sat, 19 Dec 2026 11:15:45 GMT"
+            },
+            {
+              "key": "server",
+              "value": "uvicorn"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": null
+        }
+      ]
+    }
+  ]
+}

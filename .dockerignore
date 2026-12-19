@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.git/
+.gitignore
+.gitattributes
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.env/
+*.log
+.DS_Store
+Thumbs.db
+*.md
+web project.postman_collection.json
