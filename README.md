@@ -4,8 +4,8 @@ Inventory API and dashboard for electronic components: track stock, prices and r
 
 | | |
 |---|---|
-| Docker image | `ay73/voltstock:latest` - _add Docker Hub link_ |
-| Live demo | _add deployment URL_ |
+| Docker image | https://hub.docker.com/repository/docker/ay73/voltstock |
+| Live demo | https://voltstock-production.up.railway.app/ |
 | Postman collection | [`web project.postman_collection.json`](./web%20project.postman_collection.json) |
 | Postman docs | [`postman docs (test api)`](https://asadaction666-2037632.postman.co/workspace/83bb1b50-0349-40aa-8bd6-1652966c2ba4/documentation/60868636-ddc266d4-b9ae-4444-b3c5-f8736705fb92)
 
